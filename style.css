@@ -1,0 +1,114 @@
+body {
+    background-color: #f0f2f5;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+
+#container {
+    justify-content: flex-start;
+    background-color: #ffffff;
+    width: 460px;
+    padding: 40px;
+    padding-right: 260px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(24, 118, 195, 0.646);
+    text-align: start;
+    position: relative;
+}
+
+label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+    color: #333333;
+}
+
+.campo input,
+.campo select {
+    width: 260px;
+    padding: 8px;
+    font-size: 24px;        
+    box-sizing: border-box;
+}
+
+#titulo {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+#btn-finalizar {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 12px 7px;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 260px;
+    font-size: 16px;
+    margin-top: 7px;
+}
+
+#btn-finalizar:hover {
+    background-color: #0056b3;
+}
+
+#mensagem-feedback {
+    margin-top: 20px;
+    font-weight: bold;
+    color: #ffffff; 
+}
+
+.inner-card {
+    justify-content: end;
+    position: absolute;
+    top: 50px;
+    right: 18px;
+    width: 260px;
+    background: #ffffff;
+    border-radius: 10px;
+    padding: 50px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.14);
+    border: 7px solid rgba(0,0,0,0.06);
+    text-align: left;
+    transition: transform 180ms ease, box-shadow 180ms ease, background-color 180ms ease;
+}
+
+.inner-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 24px rgba(0,0,0,0.14);
+}
+
+.inner-card h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+.inner-card.design {
+    background: linear-gradient(180deg, #f6efff 0%, #f3e7ff 100%);
+    border-left: 6px solid #7b3fbf; /* roxo */
+}
+
+.inner-card.design h3,
+.inner-card.design p strong {
+    color: #5a2a7a;
+}
+
+.inner-card.development {
+    background: linear-gradient(180deg, #eaf9ef 0%, #e0f6e4 100%);
+    border-left: 6px solid #ffffff; /* verde */
+}
+
+.inner-card.development h3,
+.inner-card.development p strong {
+    color: #216b33;
+}
+
+.inner-card.default {
+    background: #ffffff;
+}
